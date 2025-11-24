@@ -1,0 +1,4 @@
+# Dependencias del proyecto
+# Ejemplo:
+# pandas==1.5.3
+# requests==2.31.0
